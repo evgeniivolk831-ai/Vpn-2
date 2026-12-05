@@ -1,4 +1,1 @@
-vless://ce79e322-6090-48de-92c2-9ed2334c4a46@coughed-gongs.freevideochats.org:443?encryption=none&security=reality&sni=melious.ai&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&type=xhttp&host=melious.ai&path=%2F&mode=auto#GP-01-RESILIENT
-vless://06fcc3c9-1853-4eaa-8ba4-de6b9a798939@109.122.195.183:25565?mode=auto&path=%2F&security=reality&encryption=none&pbk=SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo&fp=chrome&spx=%2F9nB95iNxoS5lLU0&type=xhttp&sni=www.pinterest.com&sid=fdf99d671c6af0#GP-02-RESILIENT
-vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&security=tls&fp=firefox&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto#GP-03-NORMAL
-vless://5d6cf4d7-de30-4710-a076-fca1ec4a30b1@31.76.6.6:8443?security=tls&sni=ed-ru3.dotinfo.cfd&fp=firefox&type=xhttp&path=%2Fstream&mode=stream-one&encryption=none#GP-15-NORMAL
+vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@196.240.5.22:443?&security=tls&fp=chrome&alpn=h2&sni=7d01ce6f.ferrin.uk&type=xhttp#GP-01-NORMAL
