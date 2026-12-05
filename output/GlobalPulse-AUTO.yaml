@@ -1,82 +1,54 @@
 mixed-port: 7890
 mode: rule
 proxies:
-  - name: "GP-01-NORMAL"
+  - name: "GP-01-RESILIENT"
     type: vless
-    server: "aaaaaaa.66-02.kdns.fr"
+    server: "coughed-gongs.freevideochats.org"
     port: 443
-    uuid: "8b10a8a5-3761-4e56-ada9-f1b989c47fde"
+    uuid: "ce79e322-6090-48de-92c2-9ed2334c4a46"
     udp: true
-    network: "grpc"
+    network: "xhttp"
     tls: true
-    servername: "aaaaaaa.66-02.kdns.fr"
-    client-fingerprint: "chrome"
-  - name: "GP-02-NORMAL"
-    type: vless
-    server: "z.66-02.kdns.fr"
-    port: 443
-    uuid: "8b10a8a5-3761-4e56-ada9-f1b989c47fde"
-    udp: true
-    network: "grpc"
-    tls: true
-    servername: "z.66-02.kdns.fr"
-    client-fingerprint: "chrome"
-  - name: "GP-03-RESILIENT"
-    type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "fuck.rkn"
+    servername: "melious.ai"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
+      public-key: "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM"
+  - name: "GP-02-RESILIENT"
+    type: vless
+    server: "109.122.195.183"
+    port: 25565
+    uuid: "06fcc3c9-1853-4eaa-8ba4-de6b9a798939"
+    udp: true
+    network: "xhttp"
+    tls: true
+    servername: "www.pinterest.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo"
+      short-id: "fdf99d671c6af0"
+  - name: "GP-03-NORMAL"
+    type: vless
+    server: "201.34.142.108"
+    port: 443
+    uuid: "4777d90d-265b-4927-a0d1-63f36ed1421c"
+    udp: true
+    network: "xhttp"
+    tls: true
+    client-fingerprint: "firefox"
   - name: "GP-04-RESILIENT"
     type: vless
-    server: "195.123.240.65"
+    server: "47.253.226.114"
     port: 443
-    uuid: "ce18d0eb-5c71-41f9-96e5-1632e22456e4"
+    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
     udp: true
     network: "raw"
     flow: "xtls-rprx-vision"
     tls: true
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE"
-      short-id: "19296c9f1bf9c7b1"
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
   - name: "GP-05-RESILIENT"
-    type: vless
-    server: "195.211.98.43"
-    port: 443
-    uuid: "1b4b11d5-4c2d-4533-9a55-636757cdee94"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA"
-      short-id: "9c56fddf237e8eaf"
-  - name: "GP-06-RESILIENT"
-    type: vless
-    server: "45.144.112.55"
-    port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
-    udp: true
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "yahoo.com"
-    reality-opts:
-      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
-      short-id: "c39cc7310a"
-  - name: "GP-07-RESILIENT"
     type: vless
     server: "169.40.42.231"
     port: 443
@@ -90,9 +62,9 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "GP-08-RESILIENT"
+  - name: "GP-06-RESILIENT"
     type: vless
-    server: "169.40.42.89"
+    server: "169.40.42.90"
     port: 443
     uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
     udp: true
@@ -100,24 +72,37 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "yahoo.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "GP-09-RESILIENT"
+  - name: "GP-07-RESILIENT"
     type: vless
-    server: "47.253.226.114"
+    server: "45.144.112.55"
     port: 443
-    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "yahoo.com"
+    reality-opts:
+      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
+      short-id: "c39cc7310a"
+  - name: "GP-08-RESILIENT"
+    type: vless
+    server: "2.24.124.64"
+    port: 443
+    uuid: "719b9354-45e2-4718-8709-d965b64554db"
     udp: true
     network: "raw"
     flow: "xtls-rprx-vision"
     tls: true
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "GP-10-RESILIENT"
+      public-key: "zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls"
+      short-id: "9f1fc5a631ef3126"
+  - name: "GP-09-RESILIENT"
     type: vless
     server: "209.200.246.148"
     port: 443
@@ -131,48 +116,34 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "GP-11-RESILIENT"
+  - name: "GP-10-RESILIENT"
     type: vless
-    server: "2.24.124.64"
+    server: "195.123.240.65"
     port: 443
-    uuid: "719b9354-45e2-4718-8709-d965b64554db"
+    uuid: "ce18d0eb-5c71-41f9-96e5-1632e22456e4"
     udp: true
     network: "raw"
     flow: "xtls-rprx-vision"
     tls: true
     servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls"
-      short-id: "9f1fc5a631ef3126"
-  - name: "GP-12-RESILIENT"
+      public-key: "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE"
+      short-id: "19296c9f1bf9c7b1"
+  - name: "GP-11-RESILIENT"
     type: vless
-    server: "87.199.205.28"
-    port: 443
-    uuid: "501a2da5-cb22-4a3f-915e-e3b821d1d62d"
+    server: "172.96.192.167"
+    port: 8443
+    uuid: "8bb77b5e-1570-403f-b83c-829c4e455f77"
     udp: true
     network: "tcp"
-    flow: "xtls-rprx-vision"
     tls: true
-    servername: "vkvd754.okcdn.ru"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw"
-      short-id: "dd3519f8d7626e05"
-  - name: "GP-13-NORMAL"
-    type: vless
-    server: "188.114.98.0"
-    port: 443
-    uuid: "55b3fd10-3658-40a2-8951-ec90932d1d30"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "sinavm2.soft10.ir"
-    client-fingerprint: "unsafe"
-    ws-opts:
-      path: "/SiNAVM-SiNAVM-SiNAVM-SiNAVM"
-      headers:
-        Host: "sinavm2.soft10.ir"
-  - name: "GP-14-NORMAL"
+      public-key: "c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU"
+      short-id: "c9de415d4fbfe49f"
+  - name: "GP-12-NORMAL"
     type: vless
     server: "188.114.98.0"
     port: 443
@@ -183,23 +154,46 @@ proxies:
     servername: "farsnewsir.pages.dev"
     client-fingerprint: "unsafe"
     ws-opts:
-      path: "/"
       headers:
         Host: "farsnewsir.pages.dev"
-  - name: "GP-15-NORMAL"
+  - name: "GP-13-NORMAL"
     type: vless
-    server: "chatgpt.com"
+    server: "cdn.plumstatic.com"
     port: 443
-    uuid: "55b3fd10-3658-40a2-8951-ec90932d1d30"
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
     udp: true
     network: "ws"
     tls: true
-    servername: "sinavm2.soft10.ir"
+    servername: "cdn.plumstatic.com"
     client-fingerprint: "chrome"
     ws-opts:
-      path: "/SiNAVM-SiNAVM-SiNAVM-SiNAVM"
+      path: "/ws"
       headers:
-        Host: "sinavm2.soft10.ir"
+        Host: "cdn.plumstatic.com"
+  - name: "GP-14-NORMAL"
+    type: vless
+    server: "144.34.171.49"
+    port: 443
+    uuid: "9e8ad642-c786-489a-b9b1-22379821fce8"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "vpn.pokertool.site"
+    client-fingerprint: "random"
+    ws-opts:
+      path: "/ws-70a22f9c78d4cfa9"
+      headers:
+        Host: "vpn.pokertool.site"
+  - name: "GP-15-NORMAL"
+    type: vless
+    server: "31.76.6.6"
+    port: 8443
+    uuid: "5d6cf4d7-de30-4710-a076-fca1ec4a30b1"
+    udp: true
+    network: "xhttp"
+    tls: true
+    servername: "ed-ru3.dotinfo.cfd"
+    client-fingerprint: "firefox"
 proxy-groups:
   - name: AUTO
     type: url-test
@@ -207,9 +201,9 @@ proxy-groups:
     interval: 300
     tolerance: 80
     proxies:
-      - "GP-01-NORMAL"
-      - "GP-02-NORMAL"
-      - "GP-03-RESILIENT"
+      - "GP-01-RESILIENT"
+      - "GP-02-RESILIENT"
+      - "GP-03-NORMAL"
       - "GP-04-RESILIENT"
       - "GP-05-RESILIENT"
       - "GP-06-RESILIENT"
@@ -218,7 +212,7 @@ proxy-groups:
       - "GP-09-RESILIENT"
       - "GP-10-RESILIENT"
       - "GP-11-RESILIENT"
-      - "GP-12-RESILIENT"
+      - "GP-12-NORMAL"
       - "GP-13-NORMAL"
       - "GP-14-NORMAL"
       - "GP-15-NORMAL"
