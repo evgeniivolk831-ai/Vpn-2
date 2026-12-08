@@ -1,1 +1,1 @@
-vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?mode=auto&path=%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&security=reality&encryption=none&pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E&host=pimg.mycdn.me&type=xhttp&sni=pimg.mycdn.me#GP-01-RESILIENT
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@48.102.213.255:443?security=tls&type=xhttp&path=%2F3d1dff6cb6b2&host=ru1.meowcat.me&packetEncoding=xudp&alpn=h2&sni=ru1.meowcat.me&fp=chrome&mode=auto&encryption=none#GP-01-NORMAL

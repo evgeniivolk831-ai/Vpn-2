@@ -3,12 +3,12 @@
   "published": 15,
   "resilient": 10,
   "normal": 5,
-  "scanned": 237,
-  "tcp_live": 210,
+  "scanned": 203,
+  "tcp_live": 179,
   "e2e_candidates": 76,
-  "e2e_verified": 29,
-  "e2e_failed": 7,
-  "generated_at": 1796704229,
+  "e2e_verified": 27,
+  "e2e_failed": 19,
+  "generated_at": 1796748381,
   "verification": "xray-vless-e2e-multi-probe-via-socks",
   "test_url": "https://www.gstatic.com/generate_204",
   "probes": {
@@ -18,11 +18,11 @@
   },
   "sources": {
     "zieng2-universal": {
-      "fetched": 106,
+      "fetched": 110,
       "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt"
     },
     "mehrtat-vless": {
-      "fetched": 84,
+      "fetched": 60,
       "url": "https://raw.githubusercontent.com/mehrtat/vless-collector/main/vless.txt"
     },
     "baarcuda-top100": {
@@ -51,80 +51,25 @@
   "grpc_published": 0,
   "nodes": [
     {
-      "name": "2.27.27.33:443",
-      "host": "2.27.27.33",
+      "name": "[US] Art.29",
+      "host": "48.102.213.255",
       "port": 443,
-      "class": "RESILIENT",
-      "security": "reality",
+      "class": "NORMAL",
+      "security": "tls",
       "transport": "xhttp",
-      "latency_ms": 746.1,
-      "tcp_latency_ms": 149.4,
-      "e2e": true
-    },
-    {
-      "name": "15.204.97.219:23576",
-      "host": "15.204.97.219",
-      "port": 23576,
-      "class": "RESILIENT",
-      "security": "reality",
-      "transport": "tcp",
-      "latency_ms": 212.2,
-      "tcp_latency_ms": 6.8,
+      "latency_ms": 833.5,
+      "tcp_latency_ms": 126.8,
       "e2e": true
     },
     {
       "name": "🇺🇸 United States — #94",
-      "host": "15.204.97.219",
-      "port": 23576,
-      "class": "RESILIENT",
-      "security": "reality",
-      "transport": "raw",
-      "latency_ms": 212.0,
-      "tcp_latency_ms": 6.9,
-      "e2e": true
-    },
-    {
-      "name": "🇺🇸 United States — #95",
-      "host": "47.251.108.158",
+      "host": "47.253.226.114",
       "port": 443,
       "class": "RESILIENT",
       "security": "reality",
       "transport": "raw",
-      "latency_ms": 366.7,
-      "tcp_latency_ms": 22.8,
-      "e2e": true
-    },
-    {
-      "name": "148.135.86.162:10000",
-      "host": "148.135.86.162",
-      "port": 10000,
-      "class": "RESILIENT",
-      "security": "reality",
-      "transport": "tcp",
-      "latency_ms": 673.5,
-      "tcp_latency_ms": 26.3,
-      "e2e": true
-    },
-    {
-      "name": "🇺🇸 United States — #93",
-      "host": "195.123.240.65",
-      "port": 443,
-      "class": "RESILIENT",
-      "security": "reality",
-      "transport": "raw",
-      "latency_ms": 320.3,
-      "tcp_latency_ms": 30.8,
-      "e2e": true
-    },
-    {
-      "name": "🇺🇸 United States — #92",
-      "host": "195.211.98.43",
-      "port": 443,
-      "class": "RESILIENT",
-      "security": "reality",
-      "transport": "raw",
-      "latency_ms": 1508.2,
-      "tcp_latency_ms": 58.8,
+      "latency_ms": 123.7,
+      "tcp_latency_ms": 3.5,
       "e2e": true
     },
     {
@@ -134,8 +79,30 @@
       "class": "RESILIENT",
       "security": "reality",
       "transport": "tcp",
-      "latency_ms": 427.9,
-      "tcp_latency_ms": 60.9,
+      "latency_ms": 250.9,
+      "tcp_latency_ms": 7.5,
+      "e2e": true
+    },
+    {
+      "name": "169.40.42.202:443",
+      "host": "169.40.42.202",
+      "port": 443,
+      "class": "RESILIENT",
+      "security": "reality",
+      "transport": "tcp",
+      "latency_ms": 209.4,
+      "tcp_latency_ms": 8.2,
+      "e2e": true
+    },
+    {
+      "name": "185.95.231.156:443",
+      "host": "185.95.231.156",
+      "port": 443,
+      "class": "RESILIENT",
+      "security": "reality",
+      "transport": "tcp",
+      "latency_ms": 146.6,
+      "tcp_latency_ms": 8.2,
       "e2e": true
     },
     {
@@ -145,30 +112,63 @@
       "class": "RESILIENT",
       "security": "reality",
       "transport": "tcp",
-      "latency_ms": 431.1,
-      "tcp_latency_ms": 61.7,
+      "latency_ms": 239.8,
+      "tcp_latency_ms": 8.3,
       "e2e": true
     },
     {
-      "name": "🇺🇸 United States — #88",
-      "host": "47.253.226.114",
+      "name": "66.70.179.198:2053",
+      "host": "66.70.179.198",
+      "port": 2053,
+      "class": "RESILIENT",
+      "security": "reality",
+      "transport": "tcp",
+      "latency_ms": 230.1,
+      "tcp_latency_ms": 14.6,
+      "e2e": true
+    },
+    {
+      "name": "🇨🇦 Canada — #15",
+      "host": "209.200.246.148",
       "port": 443,
       "class": "RESILIENT",
       "security": "reality",
       "transport": "raw",
-      "latency_ms": 401.8,
-      "tcp_latency_ms": 74.1,
+      "latency_ms": 2597.2,
+      "tcp_latency_ms": 15.4,
       "e2e": true
     },
     {
-      "name": "104.16.10.72:443",
-      "host": "104.16.10.72",
+      "name": "38.145.220.193:443",
+      "host": "38.145.220.193",
       "port": 443,
-      "class": "NORMAL",
-      "security": "tls",
-      "transport": "ws",
-      "latency_ms": 3425.0,
-      "tcp_latency_ms": 6.5,
+      "class": "RESILIENT",
+      "security": "reality",
+      "transport": "tcp",
+      "latency_ms": 683.2,
+      "tcp_latency_ms": 64.7,
+      "e2e": true
+    },
+    {
+      "name": "🇺🇸 United States — #101",
+      "host": "47.251.108.158",
+      "port": 443,
+      "class": "RESILIENT",
+      "security": "reality",
+      "transport": "raw",
+      "latency_ms": 498.8,
+      "tcp_latency_ms": 65.4,
+      "e2e": true
+    },
+    {
+      "name": "🇺🇸 United States — #100",
+      "host": "15.204.97.219",
+      "port": 23576,
+      "class": "RESILIENT",
+      "security": "reality",
+      "transport": "raw",
+      "latency_ms": 462.7,
+      "tcp_latency_ms": 65.8,
       "e2e": true
     },
     {
@@ -178,8 +178,8 @@
       "class": "NORMAL",
       "security": "tls",
       "transport": "ws",
-      "latency_ms": 397.5,
-      "tcp_latency_ms": 6.5,
+      "latency_ms": 404.1,
+      "tcp_latency_ms": 1.9,
       "e2e": true
     },
     {
@@ -189,8 +189,8 @@
       "class": "NORMAL",
       "security": "tls",
       "transport": "ws",
-      "latency_ms": 1181.0,
-      "tcp_latency_ms": 6.5,
+      "latency_ms": 4044.6,
+      "tcp_latency_ms": 2.2,
       "e2e": true
     },
     {
@@ -200,8 +200,8 @@
       "class": "NORMAL",
       "security": "tls",
       "transport": "ws",
-      "latency_ms": 956.7,
-      "tcp_latency_ms": 6.6,
+      "latency_ms": 1146.8,
+      "tcp_latency_ms": 2.4,
       "e2e": true
     },
     {
@@ -211,8 +211,8 @@
       "class": "NORMAL",
       "security": "tls",
       "transport": "ws",
-      "latency_ms": 3399.1,
-      "tcp_latency_ms": 6.7,
+      "latency_ms": 4860.2,
+      "tcp_latency_ms": 19.8,
       "e2e": true
     }
   ]
