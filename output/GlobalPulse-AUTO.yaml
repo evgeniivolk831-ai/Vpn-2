@@ -1,103 +1,54 @@
 mixed-port: 7890
 mode: rule
 proxies:
-  - name: "GP-01-RESILIENT"
+  - name: "GP-01-NORMAL"
     type: vless
-    server: "88.216.130.35"
+    server: "188.114.98.0"
     port: 443
-    uuid: "8b557c27-da14-4947-92d5-bbb75283c1b4"
+    uuid: "4c687ae5-3a56-4269-950c-ea7306db566d"
+    udp: true
+    network: "xhttp"
+    tls: true
+    servername: "nevra.netvia.ir"
+    client-fingerprint: "unsafe"
+  - name: "GP-02-RESILIENT"
+    type: vless
+    server: "144.31.166.216"
+    port: 8443
+    uuid: "a297506d-7144-40dd-95a8-8f36294ca7ba"
     udp: true
     network: "grpc"
     tls: true
-    servername: "store.shiftsforge.com"
-    client-fingerprint: "firefox"
+    servername: "chatgpt.com"
     reality-opts:
-      public-key: "YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg"
-      short-id: "1ffa7edc68cbee82"
-  - name: "GP-02-RESILIENT"
-    type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      public-key: "P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg"
   - name: "GP-03-RESILIENT"
     type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "GP-04-RESILIENT"
-    type: vless
-    server: "47.251.108.158"
+    server: "153.56.231.73"
     port: 443
-    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
     udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
+    network: "grpc"
     tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
-      short-id: "896f52ba2cfca903"
-  - name: "GP-05-RESILIENT"
-    type: vless
-    server: "195.123.240.65"
-    port: 443
-    uuid: "ce18d0eb-5c71-41f9-96e5-1632e22456e4"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE"
-      short-id: "19296c9f1bf9c7b1"
-  - name: "GP-06-RESILIENT"
-    type: vless
-    server: "195.211.98.43"
-    port: 443
-    uuid: "1b4b11d5-4c2d-4533-9a55-636757cdee94"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA"
-      short-id: "9c56fddf237e8eaf"
-  - name: "GP-07-RESILIENT"
-    type: vless
-    server: "169.40.42.74"
-    port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
-    udp: true
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "yahoo.com"
+    servername: "717252g.nl8.h1clayd.click"
     client-fingerprint: "ios"
     reality-opts:
-      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
-      short-id: "c39cc7310a"
-  - name: "GP-08-RESILIENT"
+      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
+      short-id: "d3bd772514c87d28"
+  - name: "GP-04-RESILIENT"
+    type: vless
+    server: "45.86.158.235"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    network: "grpc"
+    tls: true
+    servername: "717252g.nl8.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
+      short-id: "d3bd772514c87d28"
+  - name: "GP-05-RESILIENT"
     type: vless
     server: "45.144.112.55"
     port: 443
@@ -110,7 +61,21 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "GP-09-RESILIENT"
+  - name: "GP-06-RESILIENT"
+    type: vless
+    server: "185.95.231.156"
+    port: 443
+    uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
+      short-id: "a3a578ab"
+  - name: "GP-07-RESILIENT"
     type: vless
     server: "169.40.42.202"
     port: 443
@@ -124,7 +89,21 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "GP-10-RESILIENT"
+  - name: "GP-08-RESILIENT"
+    type: vless
+    server: "169.40.42.89"
+    port: 443
+    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "yahoo.com"
+    client-fingerprint: "ios"
+    reality-opts:
+      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
+      short-id: "c39cc7310a"
+  - name: "GP-09-RESILIENT"
     type: vless
     server: "209.200.246.148"
     port: 443
@@ -138,35 +117,61 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "GP-11-NORMAL"
+  - name: "GP-10-RESILIENT"
     type: vless
-    server: "188.114.98.0"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    server: "66.70.179.198"
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
     udp: true
-    network: "ws"
+    network: "tcp"
     tls: true
-    servername: "jp3.yohototo.top"
-    client-fingerprint: "unsafe"
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
+    servername: "www.google.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
+      short-id: "d9706edfd06bbdd1"
+  - name: "GP-11-RESILIENT"
+    type: vless
+    server: "82.148.230.250"
+    port: 443
+    uuid: "bc912911-ebd1-4df7-85aa-8173ff03637c"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg"
+      short-id: "34d522eb873ccc55"
   - name: "GP-12-NORMAL"
     type: vless
     server: "188.114.98.0"
     port: 443
-    uuid: "2e52995e-daf9-55cf-8040-117616f60ef5"
+    uuid: "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18"
     udp: true
     network: "ws"
     tls: true
-    servername: "pl1.v2less.site"
+    servername: "direct-turkey.gamecenter-apple.info"
     client-fingerprint: "unsafe"
     ws-opts:
-      path: "/vless"
+      path: "/2PDrNF7CCXQrRUSXflJ1Mw3l"
       headers:
-        Host: "pl1.v2less.site"
+        Host: "direct-turkey.gamecenter-apple.info"
   - name: "GP-13-NORMAL"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "FCEAD694-2E27-4EEB-8836-9D4ACF3E028B"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "ws.liuzedong.ltd"
+    client-fingerprint: "unsafe"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "ws.liuzedong.ltd"
+  - name: "GP-14-NORMAL"
     type: vless
     server: "188.114.98.0"
     port: 443
@@ -177,36 +182,20 @@ proxies:
     servername: "matrix.phonicsindia.mobi"
     client-fingerprint: "unsafe"
     ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "matrix.phonicsindia.mobi"
-  - name: "GP-14-NORMAL"
-    type: vless
-    server: "104.20.0.89"
-    port: 2053
-    uuid: "5f4e9bd0-4c9a-416b-92c3-ca43174728de"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "farsnewsir.pages.dev"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "farsnewsir.pages.dev"
   - name: "GP-15-NORMAL"
     type: vless
-    server: "188.114.98.0"
+    server: "185.178.208.140"
     port: 443
-    uuid: "3efb8794-e226-4e87-a3df-0eddf5f5b17d"
+    uuid: "81d586b4-d555-491d-b72b-81bbeae1258d"
     udp: true
     network: "ws"
     tls: true
-    servername: "cloudzy.tvbs747.eu.cc"
-    client-fingerprint: "unsafe"
+    servername: "cubeland.top"
+    client-fingerprint: "firefox"
     ws-opts:
-      path: "/vless"
-      headers:
-        Host: "cloudzy.tvbs747.eu.cc"
+      path: "/api/v2/client/session/connect"
 proxy-groups:
   - name: AUTO
     type: url-test
@@ -214,7 +203,7 @@ proxy-groups:
     interval: 300
     tolerance: 80
     proxies:
-      - "GP-01-RESILIENT"
+      - "GP-01-NORMAL"
       - "GP-02-RESILIENT"
       - "GP-03-RESILIENT"
       - "GP-04-RESILIENT"
@@ -224,7 +213,7 @@ proxy-groups:
       - "GP-08-RESILIENT"
       - "GP-09-RESILIENT"
       - "GP-10-RESILIENT"
-      - "GP-11-NORMAL"
+      - "GP-11-RESILIENT"
       - "GP-12-NORMAL"
       - "GP-13-NORMAL"
       - "GP-14-NORMAL"
