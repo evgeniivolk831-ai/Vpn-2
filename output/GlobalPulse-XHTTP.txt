@@ -1,2 +1,1 @@
 vless://ecffe5b3-14b2-4ecf-9fb5-98b9de1bcffd@render.com:443?security=tls&type=xhttp&sni=germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir&fp=chrome&mode=stream-one&encryption=none#GP-01-NORMAL
-vless://5725fb87-4e27-4bf8-ac59-38dec279b9ef@95.129.236.5:443?alpn=h2&encryption=none&extra=null&fp=firefox&host=mediajets.ru&mode=packet-up&path=%2Fxhttp&security=tls&sni=mediajets.ru&type=xhttp#GP-02-NORMAL
