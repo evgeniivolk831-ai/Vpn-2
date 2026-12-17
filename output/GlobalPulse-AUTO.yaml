@@ -1,59 +1,21 @@
 mixed-port: 7890
 mode: rule
 proxies:
-  - name: "GP-01-NORMAL"
+  - name: "GP-01-RESILIENT"
     type: vless
-    server: "172.64.80.1"
-    port: 443
-    uuid: "8344360f-0349-4784-a19f-33fd92e89389"
-    udp: true
-    network: "grpc"
-    tls: true
-    servername: "sync.2ml.bid"
-    client-fingerprint: "chrome"
-  - name: "GP-02-RESILIENT"
-    type: vless
-    server: "47.251.108.158"
-    port: 443
-    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
-      short-id: "896f52ba2cfca903"
-  - name: "GP-03-RESILIENT"
-    type: vless
-    server: "173.249.207.201"
-    port: 443
-    uuid: "5d35fcae-4237-4793-a486-9d10288e2e88"
+    server: "185.230.230.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     network: "tcp"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "aws.amazon.com"
-    client-fingerprint: "chrome"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E"
-      short-id: "d1c51c91c8878dc1"
-  - name: "GP-04-RESILIENT"
-    type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "GP-05-RESILIENT"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-02-RESILIENT"
     type: vless
     server: "47.253.226.114"
     port: 443
@@ -66,9 +28,51 @@ proxies:
     client-fingerprint: "chrome"
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+  - name: "GP-03-RESILIENT"
+    type: vless
+    server: "193.151.161.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-04-RESILIENT"
+    type: vless
+    server: "162.251.61.47"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-05-RESILIENT"
+    type: vless
+    server: "178.93.212.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "GP-06-RESILIENT"
     type: vless
-    server: "172.111.38.60"
+    server: "38.91.107.9"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -82,7 +86,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "GP-07-RESILIENT"
     type: vless
-    server: "207.210.125.43"
+    server: "216.122.186.34"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -110,56 +114,54 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "GP-09-RESILIENT"
     type: vless
-    server: "45.144.112.55"
-    port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
+    server: "76.9.109.79"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     network: "tcp"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "yahoo.com"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
-      short-id: "c39cc7310a"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "GP-10-RESILIENT"
     type: vless
-    server: "173.232.186.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "38.145.220.193"
+    port: 443
+    uuid: "07a4351f-f5c8-4739-b70a-f76c08c9c9a0"
     udp: true
     network: "tcp"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
+    servername: "www.cloudflare.com"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "GP-11-RESILIENT"
+      public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
+      short-id: "446efed1ff571486"
+  - name: "GP-11-NORMAL"
     type: vless
-    server: "38.114.120.48"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "GP-12-NORMAL"
-    type: vless
-    server: "172.67.74.177"
+    server: "104.26.14.111"
     port: 2083
     uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
     udp: true
     network: "ws"
     tls: true
     servername: "site.check-looks.space"
-    client-fingerprint: "qq"
     ws-opts:
+      headers:
+        Host: "site.check-looks.space"
+  - name: "GP-12-NORMAL"
+    type: vless
+    server: "104.17.145.43"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "site.check-looks.space"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       headers:
         Host: "site.check-looks.space"
   - name: "GP-13-NORMAL"
@@ -177,29 +179,28 @@ proxies:
         Host: "site.check-looks.space"
   - name: "GP-14-NORMAL"
     type: vless
-    server: "104.16.7.70"
+    server: "172.64.150.205"
     port: 2083
     uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
     udp: true
     network: "ws"
     tls: true
     servername: "site.check-looks.space"
-    client-fingerprint: "chrome"
     ws-opts:
       path: "/"
       headers:
         Host: "site.check-looks.space"
   - name: "GP-15-NORMAL"
     type: vless
-    server: "172.64.150.13"
+    server: "104.17.3.81"
     port: 2083
     uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
     udp: true
     network: "ws"
     tls: true
     servername: "site.check-looks.space"
+    client-fingerprint: "qq"
     ws-opts:
-      path: "/"
       headers:
         Host: "site.check-looks.space"
 proxy-groups:
@@ -209,7 +210,7 @@ proxy-groups:
     interval: 300
     tolerance: 80
     proxies:
-      - "GP-01-NORMAL"
+      - "GP-01-RESILIENT"
       - "GP-02-RESILIENT"
       - "GP-03-RESILIENT"
       - "GP-04-RESILIENT"
@@ -219,7 +220,7 @@ proxy-groups:
       - "GP-08-RESILIENT"
       - "GP-09-RESILIENT"
       - "GP-10-RESILIENT"
-      - "GP-11-RESILIENT"
+      - "GP-11-NORMAL"
       - "GP-12-NORMAL"
       - "GP-13-NORMAL"
       - "GP-14-NORMAL"
