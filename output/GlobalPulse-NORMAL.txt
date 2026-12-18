@@ -1,5 +1,5 @@
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?security=tls&sni=site.check-looks.space&fp=edge&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-11-NORMAL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?&security=tls&fp=chrome&sni=site.check-looks.space&type=ws&headerType=none&host=site.check-looks.space&path=%2F&encryption=none#GP-11-NORMAL
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-12-NORMAL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-13-NORMAL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.24.9.103:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-14-NORMAL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?security=tls&sni=site.check-looks.space&fp=qq&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-15-NORMAL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?security=tls&sni=site.check-looks.space&fp=edge&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-13-NORMAL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.3.81:2083?security=tls&sni=site.check-looks.space&fp=qq&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-14-NORMAL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#GP-15-NORMAL
