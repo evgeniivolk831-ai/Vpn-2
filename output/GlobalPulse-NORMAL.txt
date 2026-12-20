@@ -1,5 +1,5 @@
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?security=tls&sni=site.check-looks.space&fp=edge&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-11-NORMAL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.3.81:2083?security=tls&sni=site.check-looks.space&fp=qq&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-12-NORMAL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-13-NORMAL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#GP-14-NORMAL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.139.193:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#GP-15-NORMAL
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?mode=auto&path=/xh&security=tls&encryption=none&insecure=0&host=fi2.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi2.detectivegame.world#GP-01-NORMAL
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#GP-02-NORMAL
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=45.145.56.78#GP-03-NORMAL
+vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#GP-04-NORMAL
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&type=grpc&security=tls&sni=pl2.omgcloud.ru&fp=chrome#GP-15-NORMAL
