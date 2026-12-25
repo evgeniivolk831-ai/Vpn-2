@@ -16,20 +16,6 @@ proxies:
       short-id: "bd8f712209a9c283"
   - name: "GP-02-RESILIENT"
     type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "GP-03-RESILIENT"
-    type: vless
     server: "142.214.215.218"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -41,7 +27,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "GP-04-RESILIENT"
+  - name: "GP-03-RESILIENT"
     type: vless
     server: "178.93.212.106"
     port: 52014
@@ -55,9 +41,9 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "GP-05-RESILIENT"
+  - name: "GP-04-RESILIENT"
     type: vless
-    server: "178.93.212.169"
+    server: "173.232.186.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -65,11 +51,10 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "cloudflare.com"
-    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "GP-06-RESILIENT"
+  - name: "GP-05-RESILIENT"
     type: vless
     server: "45.144.112.55"
     port: 443
@@ -83,22 +68,9 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "GP-07-RESILIENT"
+  - name: "GP-06-RESILIENT"
     type: vless
-    server: "47.253.226.114"
-    port: 443
-    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "GP-08-RESILIENT"
-    type: vless
-    server: "173.232.186.7"
+    server: "178.93.212.169"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -106,9 +78,38 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-07-RESILIENT"
+    type: vless
+    server: "82.148.230.250"
+    port: 443
+    uuid: "bc912911-ebd1-4df7-85aa-8173ff03637c"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg"
+      short-id: "34d522eb873ccc55"
+  - name: "GP-08-RESILIENT"
+    type: vless
+    server: "15.204.97.219"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
   - name: "GP-09-RESILIENT"
     type: vless
     server: "149.40.57.135"
@@ -125,21 +126,21 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "GP-10-RESILIENT"
     type: vless
-    server: "87.82.61.43"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "51.158.206.34"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
     udp: true
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
   - name: "GP-11-NORMAL"
     type: vless
-    server: "104.18.37.154"
+    server: "104.18.40.199"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     udp: true
@@ -153,7 +154,7 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "GP-12-NORMAL"
     type: vless
-    server: "162.159.153.209"
+    server: "104.18.37.154"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     udp: true
@@ -167,35 +168,35 @@ proxies:
         Host: "xx.jimobenpao.com"
   - name: "GP-13-NORMAL"
     type: vless
-    server: "188.114.98.0"
+    server: "172.66.0.172"
     port: 443
-    uuid: "538193f3-8f09-483f-9a0c-4ee2b2af9d0e"
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     udp: true
     network: "ws"
     tls: true
-    servername: "abibas.nl.eu.org"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/l33tLhx0SFASG4l9FERJ1g"
-      headers:
-        Host: "abibas.nl.eu.org"
-  - name: "GP-14-NORMAL"
-    type: vless
-    server: "172.67.156.147"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "jp3.yohototo.top"
+    servername: "xx.jimobenpao.com"
     client-fingerprint: "chrome"
     ws-opts:
-      path: "/tyxyws"
+      path: "/"
       headers:
-        Host: "jp3.yohototo.top"
+        Host: "xx.jimobenpao.com"
+  - name: "GP-14-NORMAL"
+    type: vless
+    server: "104.17.139.125"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xx.jimobenpao.com"
   - name: "GP-15-NORMAL"
     type: vless
-    server: "162.159.237.72"
+    server: "104.16.20.118"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     udp: true
