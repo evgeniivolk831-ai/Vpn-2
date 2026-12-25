@@ -1,5 +1,5 @@
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?security=tls&sni=fi1.detectivegame.world&alpn=h2&fp=chrome&type=xhttp&path=/xh&host=fi1.detectivegame.world&mode=auto&packetEncoding=xudp&encryption=none#GP-01-NORMAL
-vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls&encryption=none#GP-03-NORMAL
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.40.199:443?&security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-13-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.154:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-11-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.153.209:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-12-NORMAL
+vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.98.0:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&sni=abibas.nl.eu.org&fp=firefox&encryption=none#GP-13-NORMAL
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#GP-14-NORMAL
-vless://92a188aa-2e86-4557-bd30-b2079a70f824@94.103.168.210:2087?encryption=none&fp=chrome&security=tls&sni=yutrtgb.localip.ir&type=tcp#GP-15-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.237.72:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&type=ws&host=xx.jimobenpao.com&path=%2F#GP-15-NORMAL
