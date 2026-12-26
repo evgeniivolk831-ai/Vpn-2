@@ -1,5 +1,5 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?&security=tls&fp=chrome&alpn=http/1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/&encryption=none#GP-11-NORMAL
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.57:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-12-NORMAL
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.154:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-13-NORMAL
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.136.107:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-14-NORMAL
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.25.240.209:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#GP-15-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.19.151.219:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=xudp&sni=xx.jimobenpao.com&fp=chrome&encryption=none#GP-11-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.25.244.43:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-12-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.153.209:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-13-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?&security=tls&fp=chrome&alpn=http/1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/&encryption=none#GP-14-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.154:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-15-NORMAL
