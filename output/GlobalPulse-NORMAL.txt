@@ -1,3 +1,5 @@
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#GP-03-NORMAL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#GP-12-NORMAL
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?fp=firefox&host=3h-kazakhstan1.09vpn.com&path=%2Fvless%2F&security=tls&sni=3h-kazakhstan1.09vpn.com&type=ws#GP-13-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?&security=tls&fp=chrome&alpn=http/1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/&encryption=none#GP-11-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.57:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-12-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.154:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-13-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.136.107:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F&encryption=none#GP-14-NORMAL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.25.240.209:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#GP-15-NORMAL
