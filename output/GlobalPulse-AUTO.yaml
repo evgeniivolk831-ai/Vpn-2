@@ -3,25 +3,15 @@ mode: rule
 proxies:
   - name: "GP-01-NORMAL"
     type: vless
-    server: "185.138.90.170"
+    server: "nz.bot.nu"
     port: 443
-    uuid: "2a30e0a3-ec32-4524-b928-5a0d44da3b1e"
+    uuid: "789b6cbf-9b4a-4a89-826e-f341b1b83542"
     udp: true
     network: "xhttp"
     tls: true
-    servername: "pl1.efv.me"
+    servername: "nz.bot.nu"
     client-fingerprint: "firefox"
-  - name: "GP-02-NORMAL"
-    type: vless
-    server: "134.17.14.124"
-    port: 443
-    uuid: "8d562809-fcba-4612-a8bb-e5e008c36112"
-    udp: true
-    network: "xhttp"
-    tls: true
-    servername: "byw-2.avito.business"
-    client-fingerprint: "chrome"
-  - name: "GP-03-RESILIENT"
+  - name: "GP-02-RESILIENT"
     type: vless
     server: "trtn.fusetea.ir"
     port: 4545
@@ -34,7 +24,7 @@ proxies:
     reality-opts:
       public-key: "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM"
       short-id: "1d1307693a8f18f9"
-  - name: "GP-04-RESILIENT"
+  - name: "GP-03-RESILIENT"
     type: vless
     server: "162.35.101.177"
     port: 443
@@ -47,20 +37,7 @@ proxies:
     reality-opts:
       public-key: "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk"
       short-id: "bd8f712209a9c283"
-  - name: "GP-05-RESILIENT"
-    type: vless
-    server: "109.66.98.241"
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    udp: true
-    network: "grpc"
-    tls: true
-    servername: "09637fg.de31.lindqvist.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "jFoWXDHauJSQTLobEkhRrE5wzeM_W7xEHDdMyCG0nnU"
-      short-id: "4b3401620f5a3ce6"
-  - name: "GP-06-RESILIENT"
+  - name: "GP-04-RESILIENT"
     type: vless
     server: "185.103.164.69"
     port: 8443
@@ -72,22 +49,47 @@ proxies:
     reality-opts:
       public-key: "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY"
       short-id: "81628ceb"
-  - name: "GP-07-RESILIENT"
+  - name: "GP-05-NORMAL"
     type: vless
-    server: "142.214.215.218"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "179.254.166.8"
+    port: 443
+    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
     udp: true
-    network: "tcp"
+    network: "grpc"
+    tls: true
+    servername: "rankbackoff.cleanfoodshop.org"
+    client-fingerprint: "firefox"
+  - name: "GP-06-RESILIENT"
+    type: vless
+    server: "15.204.97.219"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    network: "raw"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "cloudflare.com"
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "GP-07-RESILIENT"
+    type: vless
+    server: "47.251.108.158"
+    port: 443
+    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
+    udp: true
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
+      short-id: "896f52ba2cfca903"
   - name: "GP-08-RESILIENT"
     type: vless
-    server: "178.93.212.169"
+    server: "178.93.212.106"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -101,7 +103,7 @@ proxies:
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "GP-09-RESILIENT"
     type: vless
-    server: "178.93.212.106"
+    server: "178.93.212.169"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -129,20 +131,7 @@ proxies:
       short-id: "c39cc7310a"
   - name: "GP-11-RESILIENT"
     type: vless
-    server: "47.253.226.114"
-    port: 443
-    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "GP-12-RESILIENT"
-    type: vless
-    server: "173.232.186.7"
+    server: "142.214.215.218"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -150,6 +139,20 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-12-RESILIENT"
+    type: vless
+    server: "149.40.57.135"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
@@ -169,16 +172,6 @@ proxies:
         Host: "jp3.yohototo.top"
   - name: "GP-14-NORMAL"
     type: vless
-    server: "179.254.166.8"
-    port: 443
-    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
-    udp: true
-    network: "grpc"
-    tls: true
-    servername: "rankbackoff.cleanfoodshop.org"
-    client-fingerprint: "firefox"
-  - name: "GP-15-NORMAL"
-    type: vless
     server: "138.124.86.230"
     port: 48115
     uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
@@ -187,6 +180,19 @@ proxies:
     tls: true
     servername: "138-124-86-230.sslip.io"
     client-fingerprint: "firefox"
+  - name: "GP-15-RESILIENT"
+    type: vless
+    server: "173.232.186.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
 proxy-groups:
   - name: AUTO
     type: url-test
@@ -195,10 +201,10 @@ proxy-groups:
     tolerance: 80
     proxies:
       - "GP-01-NORMAL"
-      - "GP-02-NORMAL"
+      - "GP-02-RESILIENT"
       - "GP-03-RESILIENT"
       - "GP-04-RESILIENT"
-      - "GP-05-RESILIENT"
+      - "GP-05-NORMAL"
       - "GP-06-RESILIENT"
       - "GP-07-RESILIENT"
       - "GP-08-RESILIENT"
@@ -208,6 +214,6 @@ proxy-groups:
       - "GP-12-RESILIENT"
       - "GP-13-NORMAL"
       - "GP-14-NORMAL"
-      - "GP-15-NORMAL"
+      - "GP-15-RESILIENT"
 rules:
   - MATCH,AUTO
