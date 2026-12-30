@@ -1,16 +1,19 @@
 mixed-port: 7890
 mode: rule
 proxies:
-  - name: "GP-01-NORMAL"
+  - name: "GP-01-RESILIENT"
     type: vless
-    server: "nz.bot.nu"
-    port: 443
-    uuid: "789b6cbf-9b4a-4a89-826e-f341b1b83542"
+    server: "trtn.fusetea.ir"
+    port: 4545
+    uuid: "7b501c3b-e31f-4659-ace1-8137bf539703"
     udp: true
     network: "xhttp"
     tls: true
-    servername: "nz.bot.nu"
-    client-fingerprint: "firefox"
+    servername: "www.aparat.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM"
+      short-id: "1d1307693a8f18f9"
   - name: "GP-02-RESILIENT"
     type: vless
     server: "162.35.101.177"
@@ -24,7 +27,17 @@ proxies:
     reality-opts:
       public-key: "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk"
       short-id: "bd8f712209a9c283"
-  - name: "GP-03-RESILIENT"
+  - name: "GP-03-NORMAL"
+    type: vless
+    server: "179.254.166.8"
+    port: 443
+    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
+    udp: true
+    network: "grpc"
+    tls: true
+    servername: "rankbackoff.cleanfoodshop.org"
+    client-fingerprint: "firefox"
+  - name: "GP-04-RESILIENT"
     type: vless
     server: "109.66.98.241"
     port: 443
@@ -37,16 +50,6 @@ proxies:
     reality-opts:
       public-key: "jFoWXDHauJSQTLobEkhRrE5wzeM_W7xEHDdMyCG0nnU"
       short-id: "4b3401620f5a3ce6"
-  - name: "GP-04-NORMAL"
-    type: vless
-    server: "179.254.166.8"
-    port: 443
-    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
-    udp: true
-    network: "grpc"
-    tls: true
-    servername: "rankbackoff.cleanfoodshop.org"
-    client-fingerprint: "firefox"
   - name: "GP-05-RESILIENT"
     type: vless
     server: "15.204.97.219"
@@ -63,20 +66,6 @@ proxies:
       short-id: "01"
   - name: "GP-06-RESILIENT"
     type: vless
-    server: "47.251.108.158"
-    port: 443
-    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
-    udp: true
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
-      short-id: "896f52ba2cfca903"
-  - name: "GP-07-RESILIENT"
-    type: vless
     server: "142.214.215.218"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -88,35 +77,20 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-07-RESILIENT"
+    type: vless
+    server: "47.253.226.114"
+    port: 443
+    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+    udp: true
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
   - name: "GP-08-RESILIENT"
-    type: vless
-    server: "178.93.212.106"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "GP-09-RESILIENT"
-    type: vless
-    server: "178.93.212.169"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "GP-10-RESILIENT"
     type: vless
     server: "45.144.112.55"
     port: 443
@@ -130,48 +104,63 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "GP-11-RESILIENT"
+  - name: "GP-09-RESILIENT"
     type: vless
-    server: "82.148.230.250"
-    port: 443
-    uuid: "bc912911-ebd1-4df7-85aa-8173ff03637c"
+    server: "178.93.212.106"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     network: "tcp"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg"
-      short-id: "34d522eb873ccc55"
-  - name: "GP-12-RESILIENT"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-10-RESILIENT"
     type: vless
-    server: "47.253.226.114"
-    port: 443
-    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+    server: "178.93.212.169"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
-    network: "raw"
+    network: "tcp"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "www.cloudflare.com"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-11-RESILIENT"
+    type: vless
+    server: "149.40.57.135"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "GP-13-NORMAL"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-12-NORMAL"
     type: vless
-    server: "172.67.156.147"
+    server: "172.67.159.162"
     port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    uuid: "538193f3-8f09-483f-9a0c-4ee2b2af9d0e"
     udp: true
     network: "ws"
     tls: true
-    servername: "jp3.yohototo.top"
+    servername: "abibas.nl.eu.org"
     client-fingerprint: "chrome"
     ws-opts:
-      path: "/tyxyws"
+      path: "/l33tLhx0SFASG4l9FERJ1g"
       headers:
-        Host: "jp3.yohototo.top"
-  - name: "GP-14-NORMAL"
+        Host: "abibas.nl.eu.org"
+  - name: "GP-13-NORMAL"
     type: vless
     server: "138.124.86.230"
     port: 48115
@@ -181,16 +170,33 @@ proxies:
     tls: true
     servername: "138-124-86-230.sslip.io"
     client-fingerprint: "firefox"
-  - name: "GP-15-NORMAL"
+  - name: "GP-14-RESILIENT"
     type: vless
-    server: "188.225.62.37"
-    port: 443
-    uuid: "f1cdc512-1061-4f94-86f7-cac1870f5b9b"
+    server: "173.232.186.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
-    network: "grpc"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "xcterm.com"
-    client-fingerprint: "firefox"
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GP-15-RESILIENT"
+    type: vless
+    server: "87.82.61.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
 proxy-groups:
   - name: AUTO
     type: url-test
@@ -198,10 +204,10 @@ proxy-groups:
     interval: 300
     tolerance: 80
     proxies:
-      - "GP-01-NORMAL"
+      - "GP-01-RESILIENT"
       - "GP-02-RESILIENT"
-      - "GP-03-RESILIENT"
-      - "GP-04-NORMAL"
+      - "GP-03-NORMAL"
+      - "GP-04-RESILIENT"
       - "GP-05-RESILIENT"
       - "GP-06-RESILIENT"
       - "GP-07-RESILIENT"
@@ -209,9 +215,9 @@ proxy-groups:
       - "GP-09-RESILIENT"
       - "GP-10-RESILIENT"
       - "GP-11-RESILIENT"
-      - "GP-12-RESILIENT"
+      - "GP-12-NORMAL"
       - "GP-13-NORMAL"
-      - "GP-14-NORMAL"
-      - "GP-15-NORMAL"
+      - "GP-14-RESILIENT"
+      - "GP-15-RESILIENT"
 rules:
   - MATCH,AUTO
