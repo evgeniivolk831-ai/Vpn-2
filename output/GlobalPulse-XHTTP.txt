@@ -1,1 +1,1 @@
-
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=xhttp&security=tls&sni=pl1.efv.me&fp=firefox&path=/api/v2/upload/498aee2dc35eba90cf437ae8&host=pl1.efv.me&mode=stream-one&encryption=none#GP-01-NORMAL
